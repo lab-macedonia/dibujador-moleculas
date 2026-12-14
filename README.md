@@ -55,3 +55,7 @@ Todo está en `index.html`: `<script id="engine">` (química y nombrador) y `<sc
 Single-file, dependency-free 2D molecule editor (MIT): CPK colours, IUPAC names (2013 recommendations, partially implemented) in **English and Spanish**, molar mass, DBE, numbering and step-by-step reasoning (in Spanish), geometry clean-up, **dark mode** and an ES/EN interface. It **imports SMILES and MOL/SDF V2000/V3000** (open, drag onto the canvas, or paste) and **exports MOL V2000, PNG and SVG**. Wedge/hash stereo bonds round-trip through MOL. Try `?lang=en`, `?theme=dark` or `?smiles=CC(=O)Oc1ccccc1C(=O)O` in the URL.
 
 English names are produced by translating the Spanish name and re-sorting prefixes alphabetically with English rules; 2144 of 2147 generated English names parse in OPSIN to the same constitution as the drawn molecule (this does not validate alphabetical order or PIN status). See *Limitaciones* above for what is not named (fused+bridged systems, branched polyspiro, organometallics…), for the partial IUPAC 2013 coverage (e.g. ester/acid carbons are not included in the parent chain) and for MOL limits (export is V2000 only; ring pseudoasymmetric r/s not assigned).
+
+## Privacy
+
+The published pages measure visits anonymously with [GoatCounter](https://www.goatcounter.com/), with no cookies and no personal data.
